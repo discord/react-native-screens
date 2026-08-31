@@ -73,8 +73,9 @@ open class Screen(
     var screenId: String? = null
     var isStatusBarAnimated: Boolean? = null
 
+    // Protected so Screen subclasses can write it from start/endRemovalTransition overrides.
     var isBeingRemoved = false
-        private set
+        protected set
 
     // Keeps `startTransitionRecursive` / `endTransitionRecursive` calls paired. Should be used on UI thread only.
     private var isRemovalTransitionStarted = false
