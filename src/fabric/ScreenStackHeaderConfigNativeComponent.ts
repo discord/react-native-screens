@@ -125,5 +125,6 @@ export default codegenNativeComponent<NativeProps>(
   'RNSScreenStackHeaderConfig',
   {
     interfaceOnly: true,
+    generateOptionalProperties: true,
   },
 ) as HostComponent<NativeProps>;
