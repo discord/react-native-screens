@@ -219,7 +219,7 @@ RNS_IGNORE_SUPER_CALL_END
   [self updateShadowStateWithSize:navigationBar.frame.size
                        edgeInsets:[self computeEdgeInsetsOfNavigationBar:navigationBar]
                       frameOrigin:navBarFrameInScreenView.origin];
-  for (RNSScreenStackHeaderSubview *subview in self.reactSubviews) {
+  for (RNSScreenStackHeaderSubview *subview in [self.reactSubviews copy]) {
     [subview updateShadowStateInContextOfAncestorView:navigationBar];
   }
 }
